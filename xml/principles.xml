@@ -28,6 +28,14 @@ userland layer leaves a working system, never a broken one.</para></listitem>
 </varlistentry>
 
 <varlistentry>
+<term>The base can be sealed</term>
+<listitem><para>Because the base is a single-owner layer that changes only as
+a unit, an implementation can verify or seal it as a whole, so that nothing
+outside a base upgrade — installed software, a failed update, or untrusted
+code — can alter it. The sealing mechanism is left to the implementation.</para></listitem>
+</varlistentry>
+
+<varlistentry>
 <term>Compose, do not mix</term>
 <listitem><para>Layers are combined into one view by stacking them
 (OverlayFS), not by copying files of one layer into another. Each file on

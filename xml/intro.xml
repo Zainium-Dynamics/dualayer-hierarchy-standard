@@ -33,6 +33,13 @@ of the system its own <emphasis>layer</emphasis> — a directory tree with a
 single owner — and by giving each C library its own directory, named after
 its target triplet. The running system sees the layers as one tree, composed
 at boot with OverlayFS.</para>
+
+<para>Giving the base a single owner and changing it only as a unit has a
+further consequence: the base can be verified and sealed as a whole, so that
+installed software, a failed upgrade, or untrusted code — for example an AI
+agent — cannot alter it. How an implementation seals the base is outside the
+scope of this standard; the reference implementation, Zainium OS, uses
+fs-verity.</para>
 </section>
 
 <section xml:id="name">

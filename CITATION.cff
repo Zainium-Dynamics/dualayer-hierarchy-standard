@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use or refer to this standard, please cite it as below."
 type: dataset
 title: "Dualayer Hierarchy Standard"
-version: "1.1"
-date-released: 2026-11-02
+version: "1.1.1"
+date-released: 2026-12-11
 authors:
   - family-names: Zain
     given-names: Ali

@@ -1,7 +1,7 @@
 Dualayer Hierarchy Standard (DHS)
 =================================
 
-A layered filesystem hierarchy in which musl and GNU libc run side by side.
+A layered filesystem hierarchy that keeps the operating system's base sealed and verifiable, with musl and GNU libc side by side.
 
 DHS defines where the files of an operating system live when the system is
 assembled from layers (a self-sufficient base, a layer of installed
@@ -9,7 +9,7 @@ software and a boot layer), and how two C libraries, musl and glibc, are
 installed on the same system without conflicting. "Dualayer" is dual (two
 C libraries) and layer (a system built from layers).
 
-  Version          1.1 (November 2026)
+  Version          1.1.1 (December 2026)
   PDF              https://github.com/Zainium-Dynamics/dualayer-hierarchy-standard/releases/download/latest/dualayer-hierarchy-standard.pdf
   Reference        Zainium OS
   License          CC BY-SA 4.0 (see LICENSE)
@@ -31,6 +31,13 @@ only one.
 DHS gives every part of the system its own layer with a single owner,
 composes the layers into one view at boot with OverlayFS, and gives each
 C library a directory of its own.
+
+Because each layer has a single owner and the base changes only as one unit,
+an implementation can verify and seal the base as a whole: installed
+software, a failed upgrade, or untrusted code such as an AI agent cannot
+alter it. How the base is sealed is left to the implementation; Zainium OS
+seals it with fs-verity. The same separation makes a base upgrade revertible
+and lets two C libraries coexist.
 
 
 The layout

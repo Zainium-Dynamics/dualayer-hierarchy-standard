@@ -1,7 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.1.1 — 2026-12-11
 
+- The introduction and the design principles now state what the single-owner layered base enables: the base can be verified and sealed as a whole, so that installed software, a failed upgrade, or untrusted code (such as an AI agent) cannot alter it. The sealing mechanism is left to the implementation; Zainium OS uses fs-verity. No normative (MUST/SHOULD) requirement changed.
 - Removable media are mounted in `/run/media/<user>/<label>`, never inside `/overlayer`; `/media` is not used. The FHS map lists `/media` there.
 
 ## 1.1 — 2026-11-02
