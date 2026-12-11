@@ -14,8 +14,8 @@ url: "https://zainiumdynamics.tech/dhs"
 doi: 10.5281/zenodo.24283743
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.24283744
-    description: "Version 1.1"
+    value: 10.5281/zenodo.25098045
+    description: "Version 1.1.1"
 keywords:
   - Linux
   - filesystem hierarchy
