@@ -160,8 +160,8 @@ code, .filename, .literal, .command, .envar, .function, .replaceable, tt {
   font-family: "Liberation Mono", "Courier New", monospace;
   font-size: 0.9em;
 }
-/* paths and names never break in the middle */
-code.filename, code.literal, code.command, code.envar, code.function { white-space: nowrap; }
+/* paths and names stay whole when they fit, but wrap rather than overflow the column */
+code.filename, code.literal, code.command, code.envar, code.function { overflow-wrap: anywhere; word-break: break-word; }
 .replaceable { font-style: italic; }
 pre .replaceable, pre code { font-size: 1em; }
 
