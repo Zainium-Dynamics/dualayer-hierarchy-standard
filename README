@@ -17,6 +17,19 @@ C libraries) and layer (a system built from layers).
                    10.5281/zenodo.25098045 (version 1.1.1)
 
 
+Feedback and review
+-------------------
+
+Review happens in the open, in the issue tracker. This is the canonical place
+for feedback on DHS: if something is wrong, unclear, or in conflict with how
+real systems work, open an issue.
+
+  https://github.com/Zainium-Dynamics/dualayer-hierarchy-standard/issues
+
+One issue per point, naming the chapter or section it is about. To propose a
+concrete change to the text, see CONTRIBUTING.md and send a pull request.
+
+
 Why
 ---
 
